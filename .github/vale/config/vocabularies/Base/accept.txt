@@ -10,3 +10,12 @@ Contribfest
 Baumgarten
 Trin
 El
+
+## For pattern: Sponsor Communication and Engagement
+pushback
+funders
+
+## For pattern: Discovering Cross-Team Success Stories
+Shruti
+Bist
+Programmatically
