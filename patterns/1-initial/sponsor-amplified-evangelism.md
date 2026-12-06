@@ -107,7 +107,7 @@ A large enterprise technology company used this practice as part of its CTO-fund
 
 ## Status
 
-Structured
+Initial
 
 ## Author(s)
 

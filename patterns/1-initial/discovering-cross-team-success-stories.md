@@ -112,7 +112,7 @@ A large enterprise technology company implemented this pattern for its CTO-funde
 
 ## Status
 
-Structured
+Initial
 
 ## Author(s)
 
