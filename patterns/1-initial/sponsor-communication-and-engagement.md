@@ -118,7 +118,7 @@ A large enterprise technology company ran this practice for its CTO-funded Inner
 
 ## Status
 
-Structured
+Initial
 
 ## Author(s)
 
